@@ -40,6 +40,7 @@ class StudentsDataTable extends DataTable
     public function html(): HtmlBuilder
     {
         return $this->builder()
+                    ->serverSide(false)
                     ->setTableId('students-table')
                     ->columns($this->getColumns())
                     ->minifiedAjax()
